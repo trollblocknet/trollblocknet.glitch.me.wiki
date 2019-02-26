@@ -1,0 +1,1 @@
+![](https://github.com/trollblocknet/tba-android-beta/blob/master/docs/trollblocknet-reports-system-architecture-design.pdf)
